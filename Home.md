@@ -4,7 +4,7 @@
 (Just Enjoy Software Using Scratch)
 
 ***
-Member Information
+**Member Information**
   * Sang-won Hwang
       # E-Mail: roverh@hotmail.com
   * Ji-won Kim
@@ -13,7 +13,7 @@ Member Information
       # E-Mail: hesue615@naver.com
 
 ***
-Main Goal
+**Main Goal**
   * Make a program that enjoys software for BEGINNER such as child or person who haven't known programming ever.
 
 
