@@ -13,4 +13,23 @@ Member Information
 
 ***
 Main Goal
-  * Make a program that enjoys software for BEGINNER such as child or person who haven't known software ever.
+  * Make a program that enjoys software for BEGINNER such as child or person who haven't known programming ever.
+
+
+***
+Contents
+
+
+***
+Key Features
+
+
+***
+Required Technology For Implementation
+
+
+***
+Role Of Each Member
+
+
+***
