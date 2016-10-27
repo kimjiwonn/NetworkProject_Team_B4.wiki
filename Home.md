@@ -1,7 +1,7 @@
 
 ***
-# The Title : JESUS
-(Just Enjoy Software Using Scratch)
+# The Title : JESUS (Just Enjoy Software Using Scratch)
+
 
 ***
 **Member Information**
@@ -13,6 +13,7 @@
       # E-Mail: hesue615@naver.com
 
 
+***
 **Main Goal & Brief description**
   * Glance into logical thinking by using blockcoding game
   * Make very BEGINNERS to take first step to programming more fun by solving logical thinking problems.
@@ -20,12 +21,14 @@
 ***
 **Contents**
   * Block Coding - Under certain questions, pick up the list of instructions and make order to accomplish given task.
+  * Task - Sentence problem will be given and correct answer within 5 times. When problem is solved, move to next level.
   * Ranking System - Clients will compete the accomplishment with other clients or by themselves.
 
 ***
 **Key Features**
   * Tasks are shown with list of blocks
   * Click and list unordered blocks in procedural order
+  * Correct answer in 5 times or lose the task
   * Time is ticking in the display
   * Clients are ranked by order of time accomplished
 
