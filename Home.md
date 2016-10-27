@@ -13,18 +13,21 @@
       # E-Mail: hesue615@naver.com
 
 
-**Main Goal**
-  * Glance into logical thinking to make first step in programming and enable BEGINNERS like kids or people never experienced programming to enjoy their take off.
+**Main Goal & Brief description**
+  * Glance into logical thinking by using blockcoding game
+  * Make very BEGINNERS to take first step to programming more fun by solving logical thinking problems.
 
 ***
 **Contents**
-  * Block Coding - Under certain questions, pick up the list of instruction and make order to accomplish given task.
-  * Ranking System - Clients will compete the accomplishment with other clients.
+  * Block Coding - Under certain questions, pick up the list of instructions and make order to accomplish given task.
+  * Ranking System - Clients will compete the accomplishment with other clients or by themselves.
 
 ***
 **Key Features**
-  * Click and List for Solving the Problem - Clients click blocks of unordered list by procedural order.
-  * Time Ranking System - Clients are ranked by order of time accomplished. 
+  * Tasks are shown with list of blocks
+  * Click and list unordered blocks in procedural order
+  * Time is ticking in the display
+  * Clients are ranked by order of time accomplished
 
 ***
 **Required Technology For Implementation**
@@ -42,7 +45,13 @@
 
 ***
 **Time Line**
-  * TA meeting
-  * Project Modification
-  * Coding actual application
-  * Prepare final presentation
+  * 10/28: 3 min presentation 
+  * 10/31~11/1: proposal meeting with TA
+  * 11/3: resubmit project proposal
+  * 11/4~6: make a structure
+  * 11/7~13: start coding
+  * 11/14~16: 1st progress check-up
+  * 11/21~24: start coding
+  * 11/25: 2nd progress check-up
+  * 11/26~12/3: start coding
+  * 12/4~12/8: prepare final presentation
