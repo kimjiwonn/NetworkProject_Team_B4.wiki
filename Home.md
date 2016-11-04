@@ -17,13 +17,14 @@
 **Main Goal & Brief description**
   * Glance into logical thinking by using blockcoding game
   * Make very BEGINNERS to take first step to programming more fun by solving logical thinking problems.
+  * Feel Basic Concept of Procedural Language
 
 ***
 **Contents**
-  * Block Coding - Under certain questions, pick up the list of instructions and make order to accomplish given task.
-  * Task - Sentence problem will be given and correct answer within 5 times. When problem is solved, move to next level.
-  * Ranking System - Clients will compete the accomplishment with other clients or by themselves.
-
+  * Contents Costumed for Kids - Questions as closest to the high-level language to suit for kids.
+  * Block Coding using Click and List - Under certain questions, pick up the list of instructions and make order to accomplish given task.
+  * Feedback System - After solving the problem, give a explanation about the right answer Or when user is doing great work, send cheering message
+  
 ***
 **Key Features**
   * Tasks are shown with list of blocks
