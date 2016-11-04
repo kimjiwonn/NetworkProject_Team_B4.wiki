@@ -37,8 +37,8 @@
 **Required Technology For Implementation**
   * Socket Programming
   * Multi-threading
-  * Database System
-
+  * Database System with JDBC
+  * Java GUI AWT & Swing
 
 ***
 **Role Of Each Member**
