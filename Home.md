@@ -21,17 +21,21 @@
 
 ***
 **Contents**
-  * Contents Costumed for Kids - Questions as closest to the high-level language to suit for kids.
-  * Block Coding using Click and List - Under certain questions, pick up the list of instructions and make order to accomplish given task.
-  * Feedback System - After solving the problem, give a explanation about the right answer Or when user is doing great work, send cheering message
+  * Contents Costumed for Kids
+  * Block Coding using Click and List
+  * Feedback System
   
 ***
 **Key Features**
-  * Tasks are shown with list of blocks
-  * Click and list unordered blocks in procedural order
-  * Correct answer in 5 times or lose the task
-  * Time is ticking in the display
-  * Clients are ranked by order of time accomplished
+  1. Contents Costumed for Kids
+     * Questions as closest to the high-level language to suit for kids.
+     * Play different levels, topics by tasks given from server.
+     * User information continuity.
+  2. Block Coding using Click and List
+     * Under certain questions, pick up the list of instructions and make order to accomplish given task.
+  3. Feedback System
+     * After solving the problem, give a explanation about the right answer Or when user is doing great work, send cheering message
+     * Interacted with Database System via JDBC
 
 ***
 **Required Technology For Implementation**
