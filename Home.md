@@ -34,7 +34,7 @@
   2. Block Coding using Click and List
      * Under certain questions, pick up the list of instructions and make order to accomplish given task.
   3. Feedback System
-     * After solving the problem, give a explanation about the right answer Or when user is doing great work, send cheering message
+     * When clients solve the problem, give a explanation about the right answer Or when user is doing great work, send cheering message
      * Interacted with Database System via JDBC
 
 ***
