@@ -46,10 +46,13 @@
 
 ***
 **Role Of Each Member**
-   * Programming : Sang-Won Hwang, Ji-Won Kim, Hee-Sue Lee
-   * Design For Program : Ji-Won kim
+   * Back-end System
+       * Basic Function and Server : Hee-Sue Lee
+   * Front-end System
+       * Design for Program and GUI : Sang-Won Hwang, Ji-Won Kim
    * Collect The Data : Sang-Won Hwang, Hee-Sue Lee, Ji-Won Kim
-   * Ready For Presentation : Sang-Won Hwang, Hee-Sue Lee
+   * Database Design : Sang-Won Hwang, Hee-Sue Lee, Ji-Won Kim
+   * Ready For Presentation : Sang-Won Hwang, Hee-Sue Lee, Ji-Won Kim
 
 ***
 **Time Line**
