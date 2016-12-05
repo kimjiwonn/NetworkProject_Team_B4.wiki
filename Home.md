@@ -42,7 +42,7 @@
   * Socket Programming
   * Multi-threading
   * Database System with JDBC
-  * Java GUI AWT & Swing
+  * Java GUI with javaFX
 
 ***
 **Role Of Each Member**
