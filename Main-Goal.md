@@ -5,3 +5,5 @@
   * Feel Basic Concept of Procedural Language
 
 ***
+** How to Achieve Main Goal
+  * Make a Own Content which is customized for Beginners(Kids) that takes first step to programming
