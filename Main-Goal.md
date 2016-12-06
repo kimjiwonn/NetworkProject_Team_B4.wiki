@@ -14,4 +14,4 @@
     - When client click a instruction for solving the problem, 선택된 인스트력선 마다 피드백을 제공 또한 시점을 두어 절차지향의 중요성에 대해 자각 할 수 있게끔 도와준다.
     - 아이들에게 친숙한 용어로 피드백 문장들을 만들어 제공한다.
     - Feedback Sample
-    
+    ![Feedback Sample](https://cloud.githubusercontent.com/assets/22839766/20927852/a48483a8-bc06-11e6-8fc3-51e5430a74dd.png)
