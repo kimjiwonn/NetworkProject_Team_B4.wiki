@@ -8,4 +8,4 @@
 **How to Achieve Main Goal**
   * Make a Own Content which is customized for Beginners(Kids) that takes first step to programming
     - Instruction Sample
-    
+    ![Instruction Sample](https://cloud.githubusercontent.com/assets/22839766/20927581/a0918148-bc05-11e6-826d-353338dc678e.png)
