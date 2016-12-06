@@ -15,3 +15,5 @@
     - 아이들에게 친숙한 용어로 피드백 문장들을 만들어 제공한다.
     - Feedback Sample
     ![Feedback Sample](https://cloud.githubusercontent.com/assets/22839766/20927852/a48483a8-bc06-11e6-8fc3-51e5430a74dd.png)
+
+  * 이러한 친숙한 용어들을 이용한 컨텐츠 제작과 절차지향적 사고에 근접할 수 있는 피드백 시스템을 통해 우리의 메인 골을 실현 하고자 하였습니다.
